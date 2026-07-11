@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chiến Lãnh Thổ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-box">
+
+<h1>⚔️ CHIẾN LÃNH THỔ ⚔️</h1>
+
+<div id="registerBox">
+
+<h2>Đăng ký</h2>
+
+<input id="regUser" placeholder="Tên tài khoản">
+<input id="regPass" placeholder="Mật khẩu" type="password">
+
+<button onclick="register()">Đăng ký</button>
+
+<p>
+Đã có tài khoản?
+<button onclick="showLogin()">Đăng nhập</button>
+</p>
+
+</div>
+
+
+<div id="loginBox" style="display:none">
+
+<h2>Đăng nhập</h2>
+
+<input id="loginUser" placeholder="Tên tài khoản">
+<input id="loginPass" placeholder="Mật khẩu" type="password">
+
+<button onclick="login()">Đăng nhập</button>
+
+<p>
+Chưa có tài khoản?
+<button onclick="showRegister()">Đăng ký</button>
+</p>
+
+</div>
+
+
+<div id="serverBox" style="display:none">
+
+<h2>Chọn Server</h2>
+
+<button onclick="chooseServer(1)">
+🌍 Server 1 - Đế Chế Lửa
+</button>
+
+<button onclick="chooseServer(2)">
+🌍 Server 2 - Đế Chế Băng
+</button>
+
+<button onclick="chooseServer(3)">
+🌍 Server 3 - Đế Chế Sấm
+</button>
+
+<button onclick="chooseServer(4)">
+🌍 Server 4 - Đế Chế Bóng Tối
+</button>
+
+</div>
+
+
+<div id="gameBox" style="display:none">
+
+<h2 id="welcome"></h2>
+
+<p>👑 Cấp độ: 1</p>
+<p>⚔️ Lực chiến: 100</p>
+<p>⭐ Danh vọng: 0</p>
+
+<button>
+🏰 Vào lãnh địa
+</button>
+
+</div>
+
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

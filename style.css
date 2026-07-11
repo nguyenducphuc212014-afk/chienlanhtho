@@ -1,0 +1,47 @@
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+
+.game-box{
+
+    width:400px;
+    margin:50px auto;
+    background:#222;
+    padding:25px;
+    border-radius:15px;
+
+}
+
+
+input{
+
+    display:block;
+    width:90%;
+    margin:10px auto;
+    padding:10px;
+
+}
+
+
+button{
+
+    background:#d99b00;
+    border:none;
+    padding:10px 20px;
+    margin:8px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+
+}
+
+
+button:hover{
+
+    background:#ffcc33;
+
+}
